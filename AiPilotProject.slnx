@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="AiPilotProject/AiPilotProject.csproj" Id="2b26a824-bf42-4323-86e0-333e17d38e8d">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
